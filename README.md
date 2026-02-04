@@ -1,5 +1,12 @@
-## Hi there 👋
-
+*Soy Shilon💜*
+> [!IMPORTANT]
+> Estudio en la Universidad Politecnica de Alguascalientes (UPA)
+> 
+> Estoy cursando la carrera de ingeniería Mecatrónica
+> 
+> Mi cumpleaños es el 8 de Diciembre de 1562
+> 
+> Mi color favorito es el morado 
 <!--
 **up250136ojss/up250136ojss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
