@@ -4,7 +4,7 @@
 > 
 > Estoy cursando la carrera de ingeniería Mecatrónica
 > 
-> Mi cumpleaños es el 8 de Diciembre de 1562
+> Mi cumpleaños es el 8 de Diciembre de 2007
 > 
 > Mi color favorito es el morado 
 <!--
